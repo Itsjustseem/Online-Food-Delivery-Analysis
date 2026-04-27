@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Restaurant Data Analysis Project
 
 ## Project Overview
@@ -39,3 +40,7 @@ This project analyzes restaurant data to find useful insights about restaurant r
 - Beverage demand indicates category-specific business opportunities.
 - City-wise demand patterns reveal location-based market opportunities.
 - Combined analysis of ratings, votes and pricing helps identify top-performing restaurants for strategic decision-making.
+=======
+# Online-Food-Delivery-Analysis
+Restaurant Data Analysis using Python, SQL and Power BI for insights, visualization.
+>>>>>>> 16d26f9e7d4995a77f30cc0bc9151bf9eb364b66
